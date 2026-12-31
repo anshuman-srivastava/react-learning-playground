@@ -1,0 +1,150 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f3f6fb;
+  color: #17233c;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+button, input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible, input:focus-visible {
+  outline: 3px solid #486dea;
+  outline-offset: 2px;
+}
+
+.app {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 48px 24px;
+}
+
+header {
+  margin-bottom: 32px;
+}
+
+h1, h2, h3, p {
+  margin-top: 0;
+}
+
+header h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  margin-bottom: 8px;
+}
+
+.eyebrow {
+  color: #405fbd;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(210px, 280px) 1fr;
+  gap: 20px;
+}
+
+nav, article {
+  padding: 24px;
+  background: white;
+  border: 1px solid #dfe5f0;
+  border-radius: 12px;
+}
+
+nav h2 {
+  font-size: 1rem;
+}
+
+.lesson {
+  display: block;
+  width: 100%;
+  margin-bottom: 8px;
+  padding: 12px;
+  text-align: left;
+  color: inherit;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 8px;
+}
+
+.lesson span {
+  display: block;
+  color: #52617a;
+  font-size: 0.85rem;
+}
+
+.lesson:hover, .lesson.selected {
+  background: #edf2ff;
+  border-color: #b7c8f7;
+}
+
+.example {
+  margin-top: 24px;
+}
+
+.preview {
+  padding: 20px;
+  border: 1px solid #dfe5f0;
+  border-radius: 8px 8px 0 0;
+}
+
+.preview h1 {
+  font-size: 1.4rem;
+}
+
+.preview label {
+  display: block;
+  font-weight: 600;
+}
+
+.preview input {
+  width: min(100%, 320px);
+  margin-top: 8px;
+  padding: 8px 10px;
+  border: 1px solid #aebbd0;
+  border-radius: 6px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.actions button {
+  padding: 8px 12px;
+  color: #173a9b;
+  background: #edf2ff;
+  border: 1px solid #b7c8f7;
+  border-radius: 6px;
+}
+
+pre {
+  overflow: auto;
+  margin: 0;
+  padding: 18px 20px;
+  color: #e6ecff;
+  background: #17233c;
+  border-radius: 0 0 8px 8px;
+}
+
+@media (max-width: 700px) {
+  .app {
+    padding: 28px 16px;
+  }
+
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+}
